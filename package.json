@@ -19,6 +19,7 @@
     "@react-navigation/bottom-tabs": "^7.15.10",
     "@react-navigation/drawer": "^7.9.9",
     "@react-navigation/native": "^7.2.2",
+    "@react-navigation/native-stack": "^7.15.1",
     "@react-navigation/stack": "^7.8.11",
     "@shopify/react-native-skia": "2.2.12",
     "@supabase/supabase-js": "^2.105.0",
@@ -39,6 +40,7 @@
     "moti": "^0.30.0",
     "nativewind": "^4.2.3",
     "react": "19.1.0",
+    "react-dom": "19.1.0",
     "react-native": "0.81.5",
     "react-native-gesture-handler": "~2.28.0",
     "react-native-paper": "^5.15.1",
@@ -47,6 +49,7 @@
     "react-native-screens": "~4.16.0",
     "react-native-star-rating-widget": "^1.11.0",
     "react-native-svg": "^15.12.1",
+    "react-native-web": "^0.21.0",
     "react-native-worklets": "0.5.1",
     "victory-native": "^41.20.2"
   },
